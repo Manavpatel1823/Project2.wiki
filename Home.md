@@ -1,4 +1,4 @@
-Project 2 Proposal: Mood-Based Music Recommendation Web App
+# Project 2 Proposal: Mood-Based Music Recommendation Web App
 
 Group Name: Group9
 Group Members:
