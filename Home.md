@@ -23,9 +23,11 @@ Enhanced User Experience with AI-Powered Personalization:
 
 Interface Mockup:
 ![](https://github.com/Manavpatel1823/Project2/blob/main/moodmelody_flowchart.png)
-- **Upload Screen:** Users can upload a photo from their device.
-- **Analysis Dashboard:** The detected mood (happy, sad, excited, calm, etc.) is displayed, along with a brief description of the mood analysis.
-- **Music Recommendation:** Based on the detected mood, the application provides a curated list of song recommendations with direct links to music streaming platforms.
+- **Upload Screen:
+![](https://github.com/Manavpatel1823/Project2/blob/main/login.png)
+** Users can upload a photo from their device.
+- **Analysis Dashboard and Music Recommendation:** 
+![](https://github.com/Manavpatel1823/Project2/blob/main/dashboard.png)The detected mood (happy, sad, excited, calm, etc.) is displayed, along with a brief description of the mood analysis. Based on the detected mood, the application provides a curated list of song recommendations with direct links to music streaming platforms.
 
 How Google Vision API and Gemini API Are Used:
 - **Google Vision API Integration:**
