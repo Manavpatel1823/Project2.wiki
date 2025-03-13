@@ -1,10 +1,11 @@
 # Project 2 Proposal: Mood-Based Music Recommendation Web App
 
-Group Name: Group9
-Group Members:
-Siddhesh Kisan More (su4822)
-Atharva Ashok Jadhav (hz6667)
-Vedashree Vilas Bhat (dl4176)
+Group Name: Group3
+### Group Members:
+Atharva Ambade
+Manav Patel
+Ashray Desai
+Imran Aziz
 
 Application Purpose:
 Our web application, "MoodMelody," is designed to analyze the mood of an image using the Google Vision API and recommend music based on the detected emotions. This application will allow users to upload photos, receive an emotional analysis from Google Vision, and then use the Gemini API to generate personalized music recommendations that match the detected mood.
@@ -12,7 +13,7 @@ Our web application, "MoodMelody," is designed to analyze the mood of an image u
 Unique Feature/Objective:
 The core functionality of "MoodMelody" is the integration of AI-driven image analysis with intelligent music recommendations. The application will:
 
-- Analyze facial expressions and emotional cues within an image using Google Vision API.
+- Analyze image and emotional cues within an image using Google Vision API.
 - Process the extracted mood data through Gemini API to generate music suggestions.
 - Provide an interactive interface where users can explore recommended songs based on different emotions.
 
