@@ -22,6 +22,7 @@ Enhanced User Experience with AI-Powered Personalization:
 - The app will generate music playlists based on trends in a user’s uploaded images over time.
 
 Interface Mockup:
+![](https://github.com/Manavpatel1823/Project2/blob/main/moodmelody_flowchart.png)
 - **Upload Screen:** Users can upload a photo from their device.
 - **Analysis Dashboard:** The detected mood (happy, sad, excited, calm, etc.) is displayed, along with a brief description of the mood analysis.
 - **Music Recommendation:** Based on the detected mood, the application provides a curated list of song recommendations with direct links to music streaming platforms.
