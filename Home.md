@@ -22,6 +22,9 @@ Enhanced User Experience with AI-Powered Personalization:
 - The app will generate music playlists based on trends in a user’s uploaded images over time.
 
 Interface Mockup:
+![](https://github.com/Manavpatel1823/Project2/blob/main/output.png)
+
+Login Page.
 ![](https://github.com/Manavpatel1823/Project2/blob/main/WhatsApp%20Image%202025-04-29%20at%2010.01.10.jpeg)
 
 ** Users can upload a photo from their device.
